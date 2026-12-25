@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://us-resparkedengravingpen.onrender.com/sitemap.xml
